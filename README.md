@@ -85,7 +85,25 @@ Tests are serialized as in the repository Makefile. Network-dependent tests need
 ## Getting Help
 
 - [echonet on crates.io](https://crates.io/crates/echonet)
-- [API documentation (latest version)](https://docs.rs/echonet/latest/echonet/)
+
+## References
+
+- [`echonet` API documentation on docs.rs](https://docs.rs/echonet/latest/echonet/)
+
+### Books
+
+These books use uEcho for Rust to build and test ECHONET Lite controllers and devices, from node discovery and property reads and writes to packet analysis.
+
+<table>
+  <tr>
+    <td align="center"><a href="https://www.amazon.com/dp/B0HH7B5BNR"><img src="doc/img/books/uecho-rs-en.png" alt="Cover of Hacking ECHONET Lite with Rust" width="220"></a></td>
+    <td align="center"><a href="https://www.amazon.co.jp/dp/B0HBJ2QW9W"><img src="doc/img/books/uecho-rs-ja.png" alt="『ECHONET Lite実践プログラミング』の表紙" width="220"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Hacking ECHONET Lite with Rust</strong><br><a href="https://www.amazon.com/dp/B0HH7B5BNR">View the English edition on Amazon</a></td>
+    <td align="center"><strong>ECHONET Lite実践プログラミング</strong><br><a href="https://www.amazon.co.jp/dp/B0HBJ2QW9W">Amazonで日本語版を見る</a></td>
+  </tr>
+</table>
 
 ## License
 
